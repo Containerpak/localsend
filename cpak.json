@@ -4,7 +4,7 @@
   "name": "LocalSend",
   "description": "Share files with nearby devices over the local network.",
   "version": "1.18.2",
-  "image": "ghcr.io/containerpak/localsend@sha256:5341874da098c55b42808e3a0639c479786efd8b409b15108281e01b4b4ecec7",
+  "image": "ghcr.io/containerpak/localsend@sha256:9b9c78939e3827f6262969bf50c3f17beb3c88974b25fcd0112e41b29b45e0ea",
   "binaries": [
     "/usr/bin/localsend_app"
   ],
